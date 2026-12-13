@@ -1,11 +1,15 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Haki0x" width="100%">
+</p>
+
 # Alfonso Fortunato
 
 **Platform Engineer · Kubernetes & DevSecOps** — Lugano, Switzerland (remote EU / UTC+1) · [LinkedIn](https://linkedin.com/in/alfonsofortunato/)
 
 <p align="center">
-  <a href="https://huggingface.co/devopsfortunato"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
+  <a href="https://huggingface.co/Haki0x"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
   <a href="https://ko-fi.com/haki0x"><img src="https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Support my work on Ko-fi"></a>
-  <a href="https://x.com/devopsfortunato"><img src="https://img.shields.io/badge/X-%40devopsfortunato-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow @devopsfortunato on X"></a>
+  <a href="https://x.com/Haki0x"><img src="https://img.shields.io/badge/X-%40Haki0x-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow @Haki0x on X"></a>
 </p>
 
 <p align="center">
@@ -27,11 +31,11 @@
 
 | Project | Description | Stars |
 |---------|-------------|:-----:|
-| [devpod-dotfiles-chezmoi](https://github.com/devopsfortunato/devpod-dotfiles-chezmoi) | Cross-platform Zsh, Tmux, Neovim & Bitwarden dotfiles for workstations, DevPods, and DevContainers | ★ 27 |
-| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/devopsfortunato/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 12 |
-| [Sparkfire](https://github.com/devopsfortunato/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, video, and chat on your own models | ★ 10 |
-| [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/devopsfortunato/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command vLLM recipe to serve Qwen3.8-Flash-Next FP4 on a single NVIDIA DGX Spark | ★ 8 |
-| [demo-avellino-linux-day-2024](https://github.com/devopsfortunato/demo-avellino-linux-day-2024) | Linux Day 2024 talk demo: scanning and patching container image CVEs with Trivy and Copacetic | ★ 6 |
+| [devpod-dotfiles-chezmoi](https://github.com/Haki0x/devpod-dotfiles-chezmoi) | Cross-platform Zsh, Tmux, Neovim & Bitwarden dotfiles for workstations, DevPods, and DevContainers | ★ 27 |
+| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/Haki0x/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 12 |
+| [Sparkfire](https://github.com/Haki0x/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, video, and chat on your own models | ★ 10 |
+| [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command vLLM recipe to serve Qwen3.8-Flash-Next FP4 on a single NVIDIA DGX Spark | ★ 8 |
+| [demo-avellino-linux-day-2024](https://github.com/Haki0x/demo-avellino-linux-day-2024) | Linux Day 2024 talk demo: scanning and patching container image CVEs with Trivy and Copacetic | ★ 6 |
 
 
 ---
