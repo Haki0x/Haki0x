@@ -32,9 +32,9 @@
 | Project | Description | Stars |
 |---------|-------------|:-----:|
 | [devpod-dotfiles-chezmoi](https://github.com/Haki0x/devpod-dotfiles-chezmoi) | Cross-platform Zsh, Tmux, Neovim & Bitwarden dotfiles for workstations, DevPods, and DevContainers | ★ 27 |
-| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/Haki0x/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 12 |
-| [Sparkfire](https://github.com/Haki0x/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, video, and chat on your own models | ★ 10 |
-| [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command vLLM recipe to serve Qwen3.8-Flash-Next FP4 on a single NVIDIA DGX Spark | ★ 8 |
+| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/Haki0x/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 15 |
+| [Sparkfire](https://github.com/Haki0x/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, video, and chat on your own models | ★ 11 |
+| [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command vLLM recipe to serve Qwen3.8-Flash-Next FP4 on a single NVIDIA DGX Spark | ★ 9 |
 | [demo-avellino-linux-day-2024](https://github.com/Haki0x/demo-avellino-linux-day-2024) | Linux Day 2024 talk demo: scanning and patching container image CVEs with Trivy and Copacetic | ★ 6 |
 
 
@@ -43,9 +43,9 @@
 ## Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Token Burnout](https://alfonsofortunato.com/writing/token-burnout)
 - [Fonzie: three weeks of teaching a 4B model when to look things up](https://alfonsofortunato.com/writing/fonzie-teaching-a-4b-model-when-to-look-things-up.html)
 - [vLLM vs NVIDIA Flare vs myllmbox vs TensorFold on one DGX Spark: I measured six ways to serve Qwen3.8 Flash Next](https://alfonsofortunato.com/writing/six-ways-to-serve-qwen3-8-flash-next-on-one-dgx-spark.html)
 - [One DGX Spark, four ways to serve Qwen3.8-Flash-Next](https://alfonsofortunato.com/writing/one-dgx-spark-four-ways-to-serve-qwen3-8-flash-next.html)
 - [Why I'm Betting on Local AI (and How You Can Start)](https://alfonsofortunato.com/writing/why-im-betting-on-local-ai.html)
-- [DeepSeek V4 Flash vs GLM 5.3 Flash: Who Wins on a Single Spark?](https://alfonsofortunato.com/writing/deepseek-v4-flash-vs-glm-5-3-flash-who-wins-on-a-single-spark.html)
 <!-- BLOG-POST-LIST:END -->
