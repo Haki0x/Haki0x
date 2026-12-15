@@ -10,8 +10,8 @@ const blogWorkflow = await readFile(
   "utf8",
 ).then((content) => content.replaceAll("\r\n", "\n"));
 
-test("README links to the requested X account", () => {
-  assert.match(readme, /\(https:\/\/x\.com\/devopsfortunato\)/);
+test("README X badge links to the Haki0x account", () => {
+  assert.match(readme, /<a\s+href="https:\/\/x\.com\/Haki0x">\s*<img\b/);
 });
 
 test("README omits legacy handles and third-party profile view counters", () => {
@@ -22,7 +22,7 @@ test("README omits legacy handles and third-party profile view counters", () => 
 test("README Featured Projects table parses cleanly for the star updater", () => {
   const projects = extractProjects(readme);
   assert.equal(projects.length, 5);
-  assert.ok(projects.every(({ owner }) => owner === "devopsfortunato"));
+  assert.ok(projects.every(({ owner }) => owner === "Haki0x"));
 });
 
 test("blog updater uses the local script", () => {
