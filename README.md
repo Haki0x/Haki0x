@@ -31,8 +31,8 @@
 
 | Project | Description | Stars |
 |---------|-------------|:-----:|
-| [devpod-dotfiles-chezmoi](https://github.com/Haki0x/devpod-dotfiles-chezmoi) | Cross-platform Zsh, Tmux, Neovim & Bitwarden dotfiles for workstations, DevPods, and DevContainers | ★ 27 |
-| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/Haki0x/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 15 |
+| [devpod-dotfiles-chezmoi](https://github.com/Haki0x/devpod-dotfiles-chezmoi) | Cross-platform Zsh, Tmux, Neovim & Bitwarden dotfiles for workstations, DevPods, and DevContainers | ★ 28 |
+| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/Haki0x/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 16 |
 | [Sparkfire](https://github.com/Haki0x/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, video, and chat on your own models | ★ 11 |
 | [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command vLLM recipe to serve Qwen3.8-Flash-Next FP4 on a single NVIDIA DGX Spark | ★ 9 |
 | [demo-avellino-linux-day-2024](https://github.com/Haki0x/demo-avellino-linux-day-2024) | Linux Day 2024 talk demo: scanning and patching container image CVEs with Trivy and Copacetic | ★ 6 |
