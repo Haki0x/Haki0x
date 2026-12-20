@@ -4,7 +4,7 @@
 
 # Alfonso Fortunato
 
-**Platform Engineer · Kubernetes & DevSecOps** — Lugano, Switzerland (remote EU / UTC+1) · [LinkedIn](https://linkedin.com/in/alfonsofortunato/)
+**AI Inference Systems · Platform Engineering & DevSecOps** — Lugano, Switzerland (remote EU / UTC+1) · [LinkedIn](https://linkedin.com/in/alfonsofortunato/)
 
 <p align="center">
   <a href="https://huggingface.co/Haki0x"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
@@ -19,11 +19,22 @@
 
 ---
 
-6+ years building regulated Kubernetes and OpenShift platforms that pass audit and survive production — 10+ clusters operated, 50%+ CVE reduction, supply-chain security, and self-service developer platforms.
+Core contributor to [**TensorFold**](https://github.com/ashhart/TensorFold) (**[75 merged PRs](https://github.com/ashhart/TensorFold/pulls?q=is%3Apr+is%3Amerged+author%3AHaki0x)** across CUDA, Metal, Vulkan, prompt caching, tokenization, and fail-closed verification) and platform engineer with **6+ years building regulated Kubernetes and OpenShift platforms** (10+ HA clusters, >50% CVE reduction, supply-chain security).
 
 - **Certifications:** CKA · CKAD · KCSA · KCNA · Sysdig Kraken Hunter · Snyk Certified Technical Professional
-- **Local AI (side project):** Benchmarking and serving open-weight models on one NVIDIA DGX Spark (vLLM, TensorFold, llama.cpp, Ollama) — no hype, no vendor numbers
-- **Open for work:** Looking for Platform Engineering and DevSecOps roles in regulated, product, or cloud-native teams (Switzerland / remote EU) — [get in touch](mailto:fortunato.alfonso@proton.me)
+- **Hardware & Inference:** Native LLM/multimodal serving, quantization (MXFP4/NVFP4/EXL3/GGUF), and deterministic long-horizon benchmarking on NVIDIA Blackwell (`sm_121` DGX Spark) and Apple Silicon
+- **Open for work:** AI Infrastructure, Inference Engineering, Platform Engineering, and DevSecOps roles (Switzerland / remote EU) — [get in touch](mailto:fortunato.alfonso@proton.me)
+
+---
+
+## TensorFold Core Contributions — [75 Merged PRs](https://github.com/ashhart/TensorFold/pulls?q=is%3Apr+is%3Amerged+author%3AHaki0x)
+
+Grouped by systems impact in [`ashhart/TensorFold`](https://github.com/ashhart/TensorFold):
+
+- **CUDA, Metal & Vulkan Backends:** Full-EXL3 dense dispatch, exactness gates, and clean-room Engram trellis reader on CUDA ([#5707](https://github.com/ashhart/TensorFold/pull/5707)); Metal FP32-metadata GGUF row projection ([#9950](https://github.com/ashhart/TensorFold/pull/9950)) and shared residency helpers across model families ([#10072](https://github.com/ashhart/TensorFold/pull/10072)); DFlash2 NVFP4 framing ([#4682](https://github.com/ashhart/TensorFold/pull/4682)), TFQ3 aligned dequant ([#5467](https://github.com/ashhart/TensorFold/pull/5467)), GLM warp reductions ([#5694](https://github.com/ashhart/TensorFold/pull/5694)), MSVC CUDA portability ([#7567](https://github.com/ashhart/TensorFold/pull/7567)), RoCE/THP fabric fix ([#2380](https://github.com/ashhart/TensorFold/pull/2380)), and Vulkan API/model admission checks ([#8064](https://github.com/ashhart/TensorFold/pull/8064), [#6325](https://github.com/ashhart/TensorFold/pull/6325)).
+- **Prompt Caching, KV Memory & Scheduler:** Keep and reuse prompt-cache states at every message boundary ([#8407](https://github.com/ashhart/TensorFold/pull/8407), [#6879](https://github.com/ashhart/TensorFold/pull/6879)); warm-turn 4096-row prefill alignment ([#2824](https://github.com/ashhart/TensorFold/pull/2824)); Metal prompt-cache reservation under `--parallel auto` ([#7478](https://github.com/ashhart/TensorFold/pull/7478)); paged KV pool switches across Dory, Gemma 4, Spark2.5, Nemotron, and GLM ([#2306](https://github.com/ashhart/TensorFold/pull/2306), [#2177](https://github.com/ashhart/TensorFold/pull/2177)); load-time lane pricing ([#5990](https://github.com/ashhart/TensorFold/pull/5990)); and on-demand model switching via `POST /v1/switch` ([#5743](https://github.com/ashhart/TensorFold/pull/5743)).
+- **Tokenization, Multimodal & Serving APIs:** Native SentencePiece Unigram and UMT5 prompt normalization ([#6973](https://github.com/ashhart/TensorFold/pull/6973)); shared FlowMatch/UniPC diffusion schedulers and Diffusers registry ([#7436](https://github.com/ashhart/TensorFold/pull/7436), [#6707](https://github.com/ashhart/TensorFold/pull/6707)); pure-Zig `y4m`/RGB24 video pipeline and `/v1/videos` async job store ([#6872](https://github.com/ashhart/TensorFold/pull/6872), [#6535](https://github.com/ashhart/TensorFold/pull/6535)); CUDA image generation ([#2281](https://github.com/ashhart/TensorFold/pull/2281), [#2253](https://github.com/ashhart/TensorFold/pull/2253)); Parakeet TDT host reference/mel frontend ([#6876](https://github.com/ashhart/TensorFold/pull/6876)); byte-identical vision host speedups ([#6873](https://github.com/ashhart/TensorFold/pull/6873)); and streaming/namespaced tool calls ([#3610](https://github.com/ashhart/TensorFold/pull/3610), [#2050](https://github.com/ashhart/TensorFold/pull/2050), [#2201](https://github.com/ashhart/TensorFold/pull/2201)).
+- **Fail-Closed Verification & Observability:** Profile qualification tooling and fail-closed receipt verifier ([#7906](https://github.com/ashhart/TensorFold/pull/7906)); SiOQ v0.9 indexed L0 container reader ([#8404](https://github.com/ashhart/TensorFold/pull/8404)) and shared prepared-pack digest cache ([#8534](https://github.com/ashhart/TensorFold/pull/8534)); bidirectional link fuzzer ([#5932](https://github.com/ashhart/TensorFold/pull/5932)) and ReleaseSafe CI host gates ([#2249](https://github.com/ashhart/TensorFold/pull/2249)); fail-closed admission checks before headers ([#6975](https://github.com/ashhart/TensorFold/pull/6975), [#2585](https://github.com/ashhart/TensorFold/pull/2585), [#2198](https://github.com/ashhart/TensorFold/pull/2198)); and request/reply logging + `tensorfold log` ([#4918](https://github.com/ashhart/TensorFold/pull/4918), [#5246](https://github.com/ashhart/TensorFold/pull/5246)).
 
 ---
 
@@ -31,10 +42,10 @@
 
 | Project | Description | Stars |
 |---------|-------------|:-----:|
-| [devpod-dotfiles-chezmoi](https://github.com/Haki0x/devpod-dotfiles-chezmoi) | Cross-platform Zsh, Tmux, Neovim & Bitwarden dotfiles for workstations, DevPods, and DevContainers | ★ 28 |
-| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/Haki0x/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark | ★ 17 |
+| [Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold](https://github.com/Haki0x/Qwen4-35B-A3B-FP8-DGX-Spark-TensorFold) | One-command TensorFold recipe to serve Qwen4-35B-A3B FP8 at 1M context on a single DGX Spark (shell-free Chainguard image) | ★ 18 |
 | [Sparkfire](https://github.com/Haki0x/Sparkfire) | Local-first AI workspace for one DGX Spark — OCR, speech, translation, images, video, and chat on your own models | ★ 11 |
 | [Qwen3.8-Flash-Next-FP4-Local-DGX-Spark](https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark) | One-command vLLM recipe to serve Qwen3.8-Flash-Next FP4 on a single NVIDIA DGX Spark | ★ 9 |
+| [devpod-dotfiles-chezmoi](https://github.com/Haki0x/devpod-dotfiles-chezmoi) | Cross-platform Zsh, Tmux, Neovim & Bitwarden dotfiles for workstations, DevPods, and DevContainers | ★ 28 |
 | [demo-avellino-linux-day-2024](https://github.com/Haki0x/demo-avellino-linux-day-2024) | Linux Day 2024 talk demo: scanning and patching container image CVEs with Trivy and Copacetic | ★ 6 |
 
 
